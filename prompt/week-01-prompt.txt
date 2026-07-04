@@ -1,0 +1,23 @@
+Personal Portfolio Website (Week 1)
+
+ကျနော် Graphic Designer Freelancer တစ်ယောက်အတွက် Personal Portfolio Website တစ်ခုလုပ်ချင်တယ်။ ကိုယ့် skill, service, project, contact information တွေကို online မှာ professional ဖြစ်ဖြစ်ပြနိုင်တဲ့ one-page website မျိုးလိုချင်ပါတယ်။
+
+UI/UX → Modern, clean, minimalist ဖြစ်ရမယ်။ White / light background, black / dark gray text, blue button သုံးပါ။ Emoji မသုံးဘဲ icon လေးတွေသုံးပါ။ Smooth scroll, animation, responsive design ပါရမယ်။
+
+Tech Stack → HTML, CSS, JavaScript ကိုသုံးပေးပါ။ File structure ကို beginner တွေ နားလည်လွယ်အောင် ခွဲရေးပေးပါ။
+
+Website Flow → Navigation Bar မှာ Home, About, Services, Projects, Contact links ပါရမယ်။ Mobile မှာ hamburger menu ဖြစ်ရမယ်။
+
+Hero Section မှာ Owner Name, Job Title, Short Intro, View My Work / Contact Me buttons, profile image placeholder ပါရမယ်။
+
+About Me Section မှာ owner အကြောင်း short paragraph နဲ့ skills cards တွေပါရမယ် —Graphic Design နဲ့ပက်သက်တာတွေကို icon နဲ့ပြပေးပါ။
+
+Services Section မှာ card ၃ ခုပါရမယ် — Commercial, Billboard, Flyer ၃ ခုရှိမယ် ။ Projects Section မှာ project card ၃ ခုပါရမယ် — Commercial Projects, Billboard Projects, Flyer Projects
+
+Contact Section မှာ social links ထည့်ပေးပါ — Telegram (@phyodynamic), Facebook (https://www.facebook.com/phyo.zin.ko.149116), LinkedIn (https://www.linkedin.com/in/phyozinko)။ Footer မှာ owner name, copyright text ပါရမယ်။
+
+Website တစ်ခုလုံးမှာ consistent spacing, font size, color system ဖြစ်ရမယ်။ Phone, tablet, laptop အကုန် responsive ဖြစ်ရမယ်။
+
+ပြီးရင် local run လုပ်နည်း၊ file structure, deploy လုပ်နည်းကို step-by-step ရှင်းပြပေးပါ။
+
+ခင်ဗျားက Senior Developer နဲ့ UI/UX Designer အနေနဲ့ simple ဖြစ်ပေမယ့် professional, clean, client-ready portfolio website ဖြစ်အောင်လုပ်ပေးပါ။
